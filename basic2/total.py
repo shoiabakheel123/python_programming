@@ -1,0 +1,9 @@
+eng=100
+mathematics=100
+phy=100
+che=100
+bio=100
+total=500
+totalscored=phy+che+bio+mathematics+eng
+percentage=totalscored/total*100
+print(percentage)
